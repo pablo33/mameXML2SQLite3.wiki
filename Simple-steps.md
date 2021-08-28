@@ -24,7 +24,7 @@
 13. You'll see your roms, bios, chds, samples, snaps and everything it is needed to run this games.  
 ../roms/here are a copy of your roms, bios and CHDs  
 ../snap/here are a copy of your snaps  
-../cheat/here are a copy of your needed xml cheats for this games.
+../cheat/here are a copy of your needed xml cheats for this games.  
 ../bios/here are a copy of your needed bios (just to separate them)  
 
 With this little instructions you are done on how the script works. 
