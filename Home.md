@@ -1,7 +1,9 @@
 Welcome to the mameXML2SQLite3 wiki!
 
 Yes, you have a romset of MAME games and only want a few games. This script is for you.
-You can learn more about MAME world here: [https://mameworld.info/](https://mameworld.info/)
+You can learn more about MAME world here: [https://mameworld.info/](https://mameworld.info/)  
+
+You can also take advantage of a few features:  
 
 # Features:
 ## SQLite3 database.
@@ -36,4 +38,4 @@ This allows you to check a game. Finds and checks their SHA1 hash inside the zip
 
 If you use the SCV game-list, is a good idea to "check" before "add" this games to your custom rom folder.
 
-More information on wiki pages.
+More information on wiki pages: [https://github.com/pablo33/mameXML2SQLite3/wiki/Launching-and-working-with-the-script](https://github.com/pablo33/mameXML2SQLite3/wiki/Launching-and-working-with-the-script)
