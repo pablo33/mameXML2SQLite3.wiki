@@ -1,4 +1,4 @@
-# Simple steps to follow
+# Simple steps to setup a custom romset from scratch.
 
 1. Save the scrip to a folder.  ../mameXML2SQLite3.py  
 2. Setup your romset stuff files and folders as the defaults:  
