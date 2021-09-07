@@ -41,7 +41,17 @@ Generate the mame.xml file with the same MAME version of your romset.
 In other case, you will be contrasting MAME data to a wrong File-Romset.  
 You can always use the "check" option to guess working or nonworking sets.  
 
-# User interface at the terminal:  
+## Where to put bestgames.ini and catver.ini?:
+Download the latest versions of this files and place besides the script.
+
+## How will be my custom romset:
+Your custom romset will place this folders inside:  
+- roms
+- snap  
+- cheat  
+the gamelist.csv file.
+
+## User interface at the terminal:  
 
 After lunching the script and generate the SQL database offers this options:  
 
