@@ -17,7 +17,7 @@ optional arguments:
   -ch CHEAT, --cheat CHEAT (cheat folder)  
   -sm SAMPLES, --samples SAMPLES (samples folder)  
   -sn SNAP, --snap SNAP (artwork image snapshots folder)  
-  -r ROMS, --roms ROMS  (roms folder path. Your custom rom folder.)  
+  -r CUSTOMROMSET, --customromset CUSTOMROMSET  (Your custom rom folder. There will go your custom setof games-roms and stuff.)  
 
 All arguments are optional, because it is simpler work with default locations for the files, so if you launch the script without arguments, this are the values it takes as defaults:  
 
@@ -29,7 +29,7 @@ All arguments are optional, because it is simpler work with default locations fo
 -ch   "romset/cheat"  (where your collection of cheats are, spare XML files or one "cheat.zip" file)  
 -sm   "romset/samples" (where your collection of samples are in zip files)  
 -sn   "romset/artwork/snap" (where your collection of screen-snapshots are)  
--r    "roms"        (your custom roms folder)  
+-r    "customromset"        (your custom roms folder)  
 
 **But remember:  **
 The script needs a **mame.xml** file to work for the first time, and at least the SQL-generated file the following times.  
@@ -39,7 +39,7 @@ You can generate the mame.xml file by running your mame program with this argume
 **Important but not mandatory:**
 Generate the mame.xml file with the same MAME version of your romset.  
 In other case, you will be contrasting MAME data to a wrong File-Romset.  
-You can always use the "check" option to guess working or nonworking sets.  
+You can always use the "check" option to check working or nonworking games for this MAME version romset.  
 
 ## Where to put bestgames.ini and catver.ini?:
 Download the latest versions of this files and place besides the script.
@@ -49,7 +49,7 @@ Your custom romset will place this folders inside:
 - roms
 - snap  
 - cheat  
-the gamelist.csv file.
++the gamelist.csv file.
 
 ## User interface at the terminal:  
 
@@ -67,4 +67,8 @@ After lunching the script and generate the SQL database offers this options:
 10 - Move all bios files from Custom Romset to Bios folder
 Enter an option, hit enter to exit >  
 
-Now select an option or ENTER to exit.
+Now select an option or ENTER to exit.  
+
+## Aditional info:
+Files are copied from romset folder to your custom-romset folder.
+No files are modified at your Romset, artwork, samples, chds, etc... The only files that are modified are at your custom romset folder.  
