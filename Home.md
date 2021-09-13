@@ -13,7 +13,7 @@ MAME can generate a very laaaarge xml file with information about the games that
 This allows you to extract a copy of all the bios form the Romset.  
 
 ### Search and copy a rom from Romset to custom Roms Folder
-Starts an interface to find a rom by name and copy the needed files from the Romset to your custom folder of roms. Needed files are: game-roms, bios, chds, parent's if it is a clone, some devices not included in the roms-zip files, and also samples, snap and cheats file if any.  
+Starts an interface to find a rom by name and copy the needed files from the Romset to your custom folder of roms. Needed files are: game-roms, bios, chds, parent's if it is a clone, some devices not included in the roms-zip files, and also samples, snap and cheats file if any. It also renames some roms inside the .zip file and checks its SHA1.    
 
 ### Search and remove a ROM from the custom Roms Folder
 Just delete the rom-zip file from your **custom roms** folder, and CHDs, snap, cheat, samples.  
