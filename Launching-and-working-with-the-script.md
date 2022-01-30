@@ -17,6 +17,7 @@ optional arguments:
   -ch CHEAT, --cheat CHEAT (cheat folder)  
   -sm SAMPLES, --samples SAMPLES (samples folder)  
   -sn SNAP, --snap SNAP (artwork image snapshots folder)  
+  -vd VSNAP, --vsnap VSNAP (artwork video-snaps folder)  
   -r CUSTOMROMSET, --customromset CUSTOMROMSET  (Your custom rom folder. There will go your custom setof games-roms and stuff.)  
 
 All arguments are optional, because it is simpler work with default locations for the files, so if you launch the script without arguments, this are the values it takes as defaults:  
@@ -29,6 +30,7 @@ All arguments are optional, because it is simpler work with default locations fo
 -ch   "romset/cheat"  (where your collection of cheats are, spare XML files or one "cheat.zip" file)  
 -sm   "romset/samples" (where your collection of samples are in zip files)  
 -sn   "romset/artwork/snap" (where your collection of screen-snapshots are)  
+-vd   "romset/artwork/videos" (where your collection video-snaps are)  
 -r    "customromset"        (your custom roms folder)  
 
 **But remember:  **
@@ -48,6 +50,7 @@ Download the latest versions of this files and place besides the script.
 Your custom romset will place this folders inside:  
 - roms
 - snap  
+- videos
 - cheat  
 +the gamelist.csv file.
 
