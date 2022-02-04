@@ -37,6 +37,7 @@ More information on CSV Wiki page.
 
 ### Process actions in games-list CSV file (gamelist.csv)
 This file has an action column where you can add several actions to do with this games. Actions are: "add", "remove" and "check", always related to the game. At the end you will find a modified CSV with the results.  
+You can also use "add snap", "add cheat", "add vsnap" and "add cheats" to copy just this kind of stuff.  
 You can also add new columns to add your custom data and maintain your gamelist.  
 
 If you use the SCV game-list, is a good idea to "check" before "add" this games to your custom rom folder.
