@@ -61,13 +61,13 @@ After lunching the script and generate the SQL database offers this options:
 1 - Create a bios folder with all bios roms  
 2 - Search and copy a rom from Romset to custom Roms Folder  
 3 - Search and remove a rom from the custom Roms Folder  
-4 - Check a game romset for file integrity (roms and related parents, bios, chds, devices)
-5 - Add bestgames.ini information to database
-6 - Add catver.ini information to database
-7 - Generate a games-list in CSV format (gamelist.csv)
-8 - Proccess actions in games-list CSV file (gamelist.csv)
-9 - Mark games at your custom roms folder in gamelist.csv
-10 - Move all bios files from Custom Romset to Bios folder
+4 - Check a game romset for file integrity (roms and related parents, bios, chds, devices)  
+5 - Add bestgames.ini information to database  
+6 - Add catver.ini information to database  
+7 - Generate a games-list in CSV format (gamelist.csv)  
+8 - Proccess actions in games-list CSV file (gamelist.csv)  
+9 - Mark games at your custom roms folder in gamelist.csv  
+10 - Move all bios files from Custom Romset to Bios folder  
 Enter an option, hit enter to exit >  
 
 Now select an option or ENTER to exit.  
